@@ -9,6 +9,8 @@ The regular expression query pattern includes a handful of special tokens to sup
 - `\F` - Sets the case mode to titlecase (uppercase first character, then lowercase)
 - `\E` - Ends the current case modification
 
+## Examples
+
 A picture is worth a thousand words. Here are all tokens in use[0]:
 
 ![Screenshot 2024-10-22 at 9 23 57 PM](https://github.com/user-attachments/assets/390b87a8-7b52-4446-a895-3b95e7edaf19)
